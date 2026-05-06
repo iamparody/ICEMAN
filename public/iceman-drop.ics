@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ICEMAN Countdown//Fan Site//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iceman-drop-may15-2026@iceman-countdown
+DTSTAMP:20260505T000000Z
+DTSTART:20260515T050000Z
+DTEND:20260515T060000Z
+SUMMARY:ICEMAN -- Drake Album Drops Today
+DESCRIPTION:The ice breaks. Drake's ICEMAN album drops today.\n\nStream on Spotify: https://open.spotify.com/search/iceman%20drake\nApple Music: https://music.apple.com/search?term=iceman+drake\n\nFan site -- not affiliated with Drake / OVO Sound / Republic Records.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
